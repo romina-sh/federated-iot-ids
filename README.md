@@ -34,7 +34,10 @@ Use Python 3.11+ from the repository root. The first run downloads a checksum-ve
 
 This is a single-process simulation. The client split is artificial. The separate centralized reference uses pooled data. There is no secure aggregation, differential privacy or live traffic collection. Model updates may reveal information. No deployment claims are made.
 
-## Collaboration
+## Project roles
+
+- **Romina Shokouhyniaky (@romina-sh)** — Data analysis, federated learning and model evaluation.
+- **Second contributor (invitation pending)** — IoT devices, network traffic analysis and intrusion detection context.
 
 [Two-person workflow](CONTRIBUTING.md) · [Experiment code](train.py)
 
