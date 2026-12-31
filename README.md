@@ -44,3 +44,9 @@ This is a single-process simulation. The client split is artificial. The separat
 ## Data credit
 
 S., B. & Nagapadma, R. (2023). [RT-IoT2022](https://doi.org/10.24432/C5P338), UCI Machine Learning Repository, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Derived results use binary labels, selected features and simulated partitions.
+
+## Copyright
+
+Copyright © 2026 Romina Shokouhyniaky and Matin Haghpazhouh. All rights reserved.
+
+[Scope and third-party materials](COPYRIGHT.md)
