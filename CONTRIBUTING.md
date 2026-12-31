@@ -6,7 +6,7 @@
 
 Prepare the training and test splits, implement FedAvg and the centralized baseline, and compare precision, recall and false positive rates. Document how class imbalance affects the results.
 
-### [@Matin1hpz](https://github.com/Matin1hpz) — IoT and network security
+### [Matin Haghpazhouh](https://github.com/Matin1hpz) — IoT and network security
 
 Document the devices and normal traffic represented in RT-IoT2022. Explain the flow features and verify the benign and attack labels against the dataset documentation. Review the simulated gateway assumptions and interpret false alarms and missed detections in the context of IoT device behavior.
 

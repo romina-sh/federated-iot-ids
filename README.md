@@ -37,7 +37,7 @@ This is a single-process simulation. The client split is artificial. The separat
 ## Project roles
 
 - **Romina Shokouhyniaky ([@romina-sh](https://github.com/romina-sh))** — Data analysis, federated learning and model evaluation.
-- **[@Matin1hpz](https://github.com/Matin1hpz)** — IoT devices, network traffic analysis and intrusion detection context.
+- **[Matin Haghpazhouh](https://github.com/Matin1hpz)** — IoT devices, network traffic analysis and intrusion detection context.
 
 [Two-person workflow](CONTRIBUTING.md) · [Experiment code](train.py)
 
